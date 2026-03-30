@@ -1,0 +1,1 @@
+Full E-commerce Backend Project - Spring Boot + JPA + PostgreSQL

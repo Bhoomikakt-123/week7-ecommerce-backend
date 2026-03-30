@@ -1,0 +1,10 @@
+com\ecommerce\model\entity\Payment.class
+com\ecommerce\model\entity\OrderItem.class
+com\ecommerce\controller\ProductController.class
+com\ecommerce\model\entity\Category.class
+com\ecommerce\service\ProductService.class
+com\ecommerce\model\entity\Product.class
+com\ecommerce\repository\ProductRepository.class
+com\ecommerce\model\entity\Order.class
+com\ecommerce\EcommerceApplication.class
+com\ecommerce\model\entity\User.class
